@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/sw/bash/bin/bash
 # Copyright (C) Simon Josefsson
 # Copyright (C) Viktor Szakats
 # SPDX-License-Identifier: BSD-3-Clause
